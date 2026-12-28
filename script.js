@@ -50,6 +50,7 @@ function somar() {
 
     // Caixinha branca aparece para mostrar o resultado de sucesso
     document.querySelector('.container-resultado').style.display = 'block';
+    document.getElementById('btn-limpar').style.display = "inline-block";
 }
 // função de limpae campos
 function limpar() {
@@ -63,6 +64,7 @@ function limpar() {
    localStorage.removeItem("ultimaSoma");
    document.getElementById('numero1').focus();
    document.querySelector('.container-resultado').style.display = 'none';    // esconde caixinha branca
+   document.getElementById('btn-limpar').style.display = "none";
 }
 // função de modo noturno
 // função de modo noturno
