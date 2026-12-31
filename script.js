@@ -5,6 +5,7 @@ if (somaSalva) {
     document.getElementById("resultado").innerHTML = somaSalva;
     // Garante que a caixinha branca aparece se houver histórico salvo
     document.querySelector('.container-resultado').style.display = 'block';
+    document.getElementById('btn-limpar').style.display = "inline-block";
 }
 let modoSalvo = localStorage.getItem("modoEscuro");
 if (modoSalvo === "ativado") {
@@ -32,6 +33,7 @@ function somar() {
         
         // a caixinha aparece no resultado
         document.querySelector('.container-resultado').style.display = 'block';
+        document.getElementById('btn-limpar').style.display = "inline-block";
         document.getElementById('numero1').focus(); 
         return; // Para o código aqui se houver erro
     }
